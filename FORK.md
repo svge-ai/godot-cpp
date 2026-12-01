@@ -2,7 +2,7 @@
 
 This repository is a fork of [godotengine/godot-cpp](https://github.com/godotengine/godot-cpp). It has two long-lived branches:
 
-- `master` mirrors upstream's `master` untouched. It carries no commit of ours and is only ever fast-forwarded from godotengine/godot-cpp, by `.github/workflows/svge-sync-upstream-main.yml` (daily, or by hand).
+- `master` mirrors upstream's `master` untouched. It carries no commit of ours and is only ever fast-forwarded from godotengine/godot-cpp, by `.github/workflows/svge-sync-upstream-main.yml` (daily, or by hand). Upstream's workflows are disabled on this fork; only the sync runs.
 - `svge-main`, the default branch, is [migeran/godot-cpp](https://github.com/migeran/godot-cpp) at `ace561a2` plus this file and the sync workflow. Builds that use this fork pin a commit on `svge-main`.
 
 ## What `svge-main` carries
